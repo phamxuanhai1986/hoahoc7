@@ -1,0 +1,6 @@
+{
+  "name": "Hóa Học 7",
+  "description": "Ứng dụng học Hóa học lớp 7 theo chương trình GDPT 2018 với hướng dẫn lý thuyết tương tác, bài tập tham khảo kèm lời giải chi tiết và các trò chơi trắc nghiệm vui nhộn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
